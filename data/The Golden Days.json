@@ -12,7 +12,7 @@
             "user": "NotChipz",
             "link": "https://www.youtube.com/watch?v=3EYt_Rn_hcs",
             "percent": 100,
-            "hz": 60
+            "hz": 180
         },
                                                                                             {
             "user": "Sleepy",
@@ -21,10 +21,10 @@
             "hz": 144
         },
                                                                                                     {
-            "user": "Sleepy",
-            "link": "https://youtu.be/2bRL3ptXglk",
+            "user": "Isaac",
+            "link": "https://youtu.be/3AvCdINiIcg",
             "percent": 100,
-            "hz": 144
+            "hz": 60
         }
     ]
 }
